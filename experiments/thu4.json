@@ -1,0 +1,10 @@
+{
+  "note": "Đổi màu ảnh mô phỏng theo ảnh thật bằng histogram để giảm khoảng cách miền.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {"copies": 1, "style": "hist", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
